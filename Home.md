@@ -84,4 +84,6 @@ Enable groups to decide on a restaurant quickly and fairly, considering local cu
 - Sprint VDO
     - [sprint 1](https://youtu.be/OVbAiq7yjBQ?feature=shared)
     - [sprint 2](https://youtu.be/CaL2scmboik)
+    - [sprint 3](https://youtu.be/HSwlEBdlIQ0?si=959Ukg6LlrAV8a6I)
+
 
