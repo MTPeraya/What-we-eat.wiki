@@ -43,11 +43,11 @@ Enable groups to decide on a restaurant quickly and fairly, considering local cu
 ---
 
 ## 🛠️ Tech Stack
-- **Frontend**: React, Next.js ([Vercel](https://vercel.com/))  
-- **Backend**: Next.js ([Railway](https://railway.com/) or Google Cloud)  
+- **Frontend**: React, Next.js
+- **Backend**: Next.js 
 - **Database**: PostgreSQL  
 - **Deployment**: Docker + GitHub Actions (CI/CD)  
-- **APIs**: Google Maps, Wongnai  
+- **APIs**: Google Maps
 
 ---
 
