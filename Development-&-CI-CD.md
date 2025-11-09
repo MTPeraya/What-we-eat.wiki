@@ -27,7 +27,8 @@
 </ul>
 </ol>
 <p style="margin: 0.0px 0.0px 2.0px 0.0px; font: 16.0px 'Helvetica Neue'; min-height: 19.0px"><b></b><br></p>
-<p style="margin: 0.0px 0.0px 2.0px 0.0px; font: 16.0px 'Helvetica Neue'"><b>2. Architecture Diagram</b></p>
+
+<h2><b>2. Architecture Diagram</b></h2>
 <p style="margin: 0.0px 0.0px 0.0px 0.0px; font: 13.0px 'Helvetica Neue'">Here is a visual representation of the system:</p>
 <p style="margin: 0.0px 0.0px 0.0px 0.0px; font: 13.0px 'Helvetica Neue'">[Frontend - Next.js] &lt;---&gt; [Backend - Next.js API] &lt;---&gt; [PostgreSQL Database]</p>
 <p style="margin: 0.0px 0.0px 0.0px 0.0px; font: 13.0px 'Helvetica Neue'"><span class="Apple-converted-space">&nbsp;&nbsp; &nbsp; &nbsp; </span>| <span class="Apple-converted-space">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; </span>|</p>
@@ -39,12 +40,13 @@
 <li style="margin: 0.0px 0.0px 0.0px 0.0px; font: 13.0px 'Helvetica Neue'"><span style="font: 9.0px Menlo"></span>Backend queries the database and external APIs.</li>
 <li style="margin: 0.0px 0.0px 0.0px 0.0px; font: 13.0px 'Helvetica Neue'"><span style="font: 9.0px Menlo"></span>Docker containers run frontend, backend, and database for consistency.</li>
 </ul>
-<p style="margin: 0.0px 0.0px 0.0px 0.0px; font: 13.0px 'Helvetica Neue'">You can replace the ASCII diagram with a proper diagram using Lucidchart, Figma, or Mermaid.js in your wiki.</p>
-<p style="margin: 0.0px 0.0px 0.0px 0.0px; font: 13.0px 'Helvetica Neue'; min-height: 15.0px"><br></p>
-<p style="margin: 0.0px 0.0px 2.0px 0.0px; font: 16.0px 'Helvetica Neue'"><b>3. Contribution Guidelines</b></p>
-<p style="margin: 0.0px 0.0px 0.0px 0.0px; font: 13.0px 'Helvetica Neue'">We welcome contributions! Please follow these standards:</p>
-<p style="margin: 0.0px 0.0px 2.0px 0.0px; font: 16.0px 'Helvetica Neue'"><b>Code Style</b></p>
-<ul style="list-style-type: disc">
+
+<br>
+
+<h2><b>3. Contribution Guidelines</b></h2>
+<p >We welcome contributions! Please follow these standards:</p>
+<p><b>Code Style</b></p>
+<ul>
 <li style="margin: 0.0px 0.0px 0.0px 0.0px; font: 13.0px 'Helvetica Neue'"><span style="font: 9.0px Menlo"></span>Use <b>Prettier</b> for formatting.</li>
 <li style="margin: 0.0px 0.0px 0.0px 0.0px; font: 13.0px 'Helvetica Neue'"><span style="font: 9.0px Menlo"></span>Follow <b>ESLint rules</b> for JS/TS files.</li>
 <li style="margin: 0.0px 0.0px 0.0px 0.0px; font: 13.0px 'Helvetica Neue'"><span style="font: 9.0px Menlo"></span>Write <b>clear, descriptive commit messages</b>.</li>
@@ -71,7 +73,7 @@
 <li>CI will automatically run lint + test jobs for PRs.</li>
 </ul>
 <p><br></p>
-<p><b>4. FAQ / Troubleshooting</b></p>
+<h2><b>4. FAQ / Troubleshooting</b></h2>
 
 Issue | Solution
 -- | --
