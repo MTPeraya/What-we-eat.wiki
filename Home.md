@@ -77,14 +77,25 @@ Enable groups to decide on a restaurant quickly and fairly, considering local cu
 
 ---
 
-## 📖 Document
-- ([GG Doc](https://docs.google.com/document/d/1lpNJAadCo4cqqWD7-w_K0akjBc4lDBaMn1u7tO5rYpU/edit?usp=sharing))
-- ([Jira](https://whatweeat.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog?atlOrigin=eyJpIjoiZjAxM2M3MDRlNDgzNGFiYTkwNTM3ZmFmZjMwMzI3OGEiLCJwIjoiaiJ9))
+# 📄 Documentation & Videos
 
-- Sprint VDO
-    - [sprint 1](https://youtu.be/OVbAiq7yjBQ?feature=shared)
-    - [sprint 2](https://youtu.be/CaL2scmboik)
-    - [sprint 3](https://youtu.be/HSwlEBdlIQ0?si=959Ukg6LlrAV8a6I)
-    - [sprint 4](https://youtu.be/ovUweeUERIg?si=9hN5qsMwIIqY5lsN)
+* [GG Doc Link](https://docs.google.com/document/d/1lpNJAadCo4cqqWD7-w_K0akjBc4lDBaMn1u7tO5rYpU/edit?usp=sharing)
+* [Jira Link](https://whatweeat.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog?atlOrigin=eyJpIjoiZjAxM2M3MDRlNDgzNGFiYTkwNTM3ZmFmZjMwMzI3OGEiLCJwIjoiaiJ9)
+
+### Software Demonstration
+[Demo video Link](https://youtu.be/lyA92GLkeNM?si=_H367hINM2da1Pe7)
+
+### Sprint Videos
+
+* [Sprint 1](https://youtu.be/OVbAiq7yjBQ?feature=shared)
+* [Sprint 2](https://youtu.be/CaL2scmboik)
+* [Sprint 3](https://youtu.be/HSwlEBdlIQ0?si=959Ukg6LlrAV8a6I)
+* [Sprint 4](https://youtu.be/ovUweeUERIg?si=9hN5qsMwIIqY5lsN)
+* [Sprint 5](https://youtu.be/wVv01Df6Tfk?si=cgTUS_y8mc96Ty0i)
+
+### Software Development Video
+[Video Link](https://youtu.be/LgBe3M6c_2I?si=Cyu-Fi4_BKWMw47e)
+---
+
 
 
